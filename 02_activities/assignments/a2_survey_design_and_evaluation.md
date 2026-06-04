@@ -40,27 +40,39 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `2`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of the survey is to identify what voters want from my party and the party's leader. It may include certain policy measures, the party's diplomatic stance, and the leader's leadership style. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+You are one month away from the election and you want to understand what voters want from your party and its leader in order to maintain your lead and eventually win the election.
+
+Target population: Individiuals aged 18 and more, with voting rights. 
+Sampling frame: it would be ideal to use the National Register of Electors, but upon my researh, it doesn't seem to provide individual phone numbers. Thus, it would be a polling company's panel of Canadian electors. 
+Sampling units: individual electors
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
+1. What is your gender?
+(1) Male (2) Female (3) non-binary
+2. In which age group do you belong to?
+(1) 18-29 (2)30-39 (3)40-49 (4)50-59 (5)60-69 (6)70 or older 
+3. Which political party do you support most?
+(1) Party A (2) Party B (3) Party C (4) None
+4. What is the most important political agenda for you?
+(1) Economy (2) Diplomacy (3) Safety (4) Social justice and redistribution (5) Environment (6) Other
+5. What is the second most important political agenda for you?
+(1) Economy (2) Diplomacy (3) Safety (4) Social justice and redistribution (5) Environment (6) Other
+6. Which is more important for you when voting for a candidate?
+(1) the party that the candidate belongs to (2) the candidate's individual trait
+7. Given the current political situation in Canada, what leadership style do you think would be beneficial for Canada?
+(1) A leader who collaborates closely with provincial premiers to find consensus, even if it takes longer
+(2) A leader who is willing to make tough, independent choices to get immediate results.
 8. write your question here... (optional)
 9. write your question here... (optional)
 10. write your question here... (optional)
@@ -71,7 +83,34 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type
+This is a sample survey with a cross-sectional design. It used a stratified probability sampling. the sample design is a stratified two-phase design based on the 2021 Census of Population. 
+2. Sample size
+A field sample of approximatively 50000 units was used. Among them, about 40000 invitation letters to the electronic questionnaire were sent to selected households across Canada. A completion of 24000 questionnaires was expected. 
+3. Target population
+The target population is the Canadian population aged 15 years and over, living in the 10 provinces of Canada. Individuals residing in Yukon, the Northwest Territories, and Nunavut are excluded.
+4. Sampling frame
+The sampling frame consists of the combination of landline and cellular telephone numbers from Census and various administrative sources with Statistics Canada's dwelling frame.
+5. Survey mode(s) 
+Survey responses were collected either through an electronic questionnarie or CATI. The respondents had the choice between French and English. 
+6. Timeline
+Data collection was from 2018-09-04 to 2018-12-28.
+7. Response rate
+The overall response rate is 41.9%
+8. Weights
+The weight factor WGHT_PER is included. It is applied to make the survey results representative of the population. Bootstrap weights were also created for the purpose of design-based variance estimation.
+9. Data processing
+A series of both authomatic and manual checks were done to ensure the consistency of survey data. For example, they checked the respondent age against the respondent birth date. For automatic check, the CATI system was used. 
+10. Cleaning, imputation, etc
+Except in a few cases, the survey used similar donor records with highest matches to fill in missing data.
+11. Sources of error
+sampling error: estimates based on a sample varies from sample to sample. It happens because the survey is based on a sample instead of a complete census.
+Non-sampling error: it includes imperfect coverage, non-response, response errors, and processing errors.
+12. Limitations, known biases, etc
+Non-response bias is one of the known biases. to reduce this bias, for the 2018 gss, adjustment such as income and household composition were used to model and adjust nonresponse.
+
+13. Link to documentation and any additional sources used
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234#a2
 ```
 
 ## Rubric
